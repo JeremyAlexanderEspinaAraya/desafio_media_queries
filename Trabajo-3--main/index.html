@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      href="assets/logo/logo-32x32.png"
+      type="image/x-icon"
+    />
+    <title>Perfumería Stgo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="assets/CSS/style.css" />
+  </head>
+  <body>
+    <div class="grid-container">
+      <nav>
+        <h1>Perfumería Stgo</h1>
+        <a href="#"><i class="fa-solid fa-cart-shopping icon"></i></a>
+        <i class="fa-solid fa-bars icon menu-toggle"></i>
+      </nav>
+      <aside>
+        <h4>Categorías</h4>
+        <div class="menu-item">
+          <a href="#">Perfumes</a>
+          <p>(4)</p>
+        </div>
+        <div class="menu-item">
+          <a href="#">Perfumes H</a>
+          <p>(2)</p>
+        </div>
+        <div class="menu-item">
+          <a href="#">Perfumes M</a>
+          <p>(2)</p>
+        </div>
+      </aside>
+
+      <section class="filters">
+        <h4>Filtrar productos</h4>
+        <label for="price">Precio máximo:</label>
+        <input
+          type="range"
+          id="price"
+          name="price"
+          min="50000"
+          max="500000"
+          step="10000"
+        />
+        <label for="brand">Marca:</label>
+        <select id="brand" name="brand">
+          <option value="all">Todas</option>
+          <option value="dior">Dior</option>
+          <option value="creed">Creed</option>
+          <option value="chanel">Chanel</option>
+          <option value="xerjoff">Xerjoff</option>
+        </select>
+        <button class="filter-btn">Aplicar filtros</button>
+      </section>
+      <main>
+        <div class="main-grid-item">
+          <a href="#"><img src="assets/img/dior.avif" alt="Dior Sauvage" /></a>
+          <h3>Dior Sauvage</h3>
+          <p>$249.990</p>
+          <button>Agregar al carrito</button>
+        </div>
+        <div class="main-grid-item">
+          <a href="#"
+            ><img src="assets/img/creed.webp" alt="Creed Aventus"
+          /></a>
+          <h3>Creed Aventus</h3>
+          <p>$450.000</p>
+          <button>Agregar al carrito</button>
+        </div>
+        <div class="main-grid-item">
+          <a href="#"><img src="assets/img/chanelmujer.webp" alt="Chanel" /></a>
+          <h3>Chanel</h3>
+          <p>$418.000</p>
+          <button>Agregar al carrito</button>
+        </div>
+        <div class="main-grid-item">
+          <a href="#"
+            ><img src="assets/img/xerjoffmujer.webp" alt="Xerjoff Purple"
+          /></a>
+          <h3>Xerjoff Purple</h3>
+          <p>$349.000</p>
+          <button>Agregar al carrito</button>
+        </div>
+      </main>
+      <footer>
+        <p>© Perfumería Stgo. Todos los derechos reservados.</p>
+      </footer>
+    </div>
+  </body>
+</html>
